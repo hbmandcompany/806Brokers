@@ -128,7 +128,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.5, ease: "easeOut" }}
             className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center"
           >
-            <Link href="/access" className="btn-primary" aria-label="Start trading with 806 Broker">
+            <Link href="/access" className="btn-primary" aria-label="Start trading with 806 Brokers">
               Start Trading
             </Link>
             <Link

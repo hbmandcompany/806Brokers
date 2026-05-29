@@ -6,7 +6,7 @@ import { SectionReveal, FadeUpItem } from "@/components/ui/SectionReveal";
 export const metadata: Metadata = {
   title: "Platform",
   description:
-    "806 Broker's integrated trading platform: general.exchange for backtesting, floppydisk.cc for model storage, and Interactive Brokers for execution.",
+    "806 Brokers' integrated trading platform: general.exchange for backtesting, floppydisk.cc for model storage, and Interactive Brokers for execution.",
 };
 
 const stackLayers = [

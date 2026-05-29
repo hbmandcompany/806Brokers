@@ -6,7 +6,7 @@ import { SectionReveal, FadeUpItem } from "@/components/ui/SectionReveal";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "806 Broker is a proprietary trading firm operating as a general partnership. Learn about our structure, philosophy, and global presence.",
+    "806 Brokers is a proprietary trading firm operating as a general partnership. Learn about our structure, philosophy, and global presence.",
 };
 
 const principles = [
@@ -51,7 +51,7 @@ export default function AboutPage() {
       <PageHeader
         label="The Firm"
         title="Serious People. Serious Capital."
-        description="806 Broker is a proprietary trading firm structured as a general partnership. We deploy systematic strategies on our own capital — no outside investors, no retail product, no compromise on discipline."
+        description="806 Brokers is a proprietary trading firm structured as a general partnership. We deploy systematic strategies on our own capital — no outside investors, no retail product, no compromise on discipline."
       />
 
       <section id="partnership" className="section-padding">
@@ -67,7 +67,7 @@ export default function AboutPage() {
               <FadeUpItem className="md:col-span-7">
                 <div className="space-y-6 text-tan">
                   <p>
-                    806 Broker operates as a general partnership — a structure
+                    806 Brokers operates as a general partnership — a structure
                     as old as modern finance and as relevant today as it was on
                     the trading floors of the 1980s. Partners and employees
                     share in the profits and losses of the firm&apos;s trading

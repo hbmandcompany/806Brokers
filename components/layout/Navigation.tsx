@@ -49,9 +49,9 @@ export function Navigation() {
             <Link
               href="/"
               className="font-display text-xl text-off-white md:text-2xl"
-              aria-label="806 Broker home"
+              aria-label="806 Brokers home"
             >
-              806 Broker
+              806 Brokers
             </Link>
 
             <nav
@@ -73,7 +73,7 @@ export function Navigation() {
               <Link
                 href="/access"
                 className="btn-outline hidden sm:inline-flex"
-                aria-label="Request access to 806 Broker"
+                aria-label="Request access to 806 Brokers"
               >
                 Request Access
               </Link>

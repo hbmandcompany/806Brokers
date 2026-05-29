@@ -18,7 +18,7 @@ export function WhoWeAre() {
                 We Trade Our Own Capital
               </h2>
               <p className="mt-6 text-lg leading-relaxed text-tan">
-                806 Broker operates as a general partnership — partners and
+                806 Brokers operates as a general partnership — partners and
                 employees trade the firm&apos;s proprietary capital using the
                 firm&apos;s own algorithmic systems. There are no outside
                 investors, no fund-of-funds structure, and no retail product.

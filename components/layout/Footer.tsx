@@ -32,9 +32,9 @@ export function Footer() {
             <Link
               href="/"
               className="font-display text-2xl text-off-white"
-              aria-label="806 Broker home"
+              aria-label="806 Brokers home"
             >
-              806 Broker
+              806 Brokers
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-tan">
               A proprietary trading firm operating systematic strategies on
@@ -81,7 +81,7 @@ export function Footer() {
 
         <div className="mt-16 border-t border-border pt-8">
           <p className="font-mono text-xs text-tobacco">
-            © {new Date().getFullYear()} 806 Broker. All rights reserved.
+            © {new Date().getFullYear()} 806 Brokers. All rights reserved.
             Proprietary and confidential.
           </p>
         </div>

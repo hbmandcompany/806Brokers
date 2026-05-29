@@ -7,11 +7,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "806 Broker — Proprietary Trading Firm",
-    template: "%s | 806 Broker",
+    default: "806 Brokers — Proprietary Trading Firm",
+    template: "%s | 806 Brokers",
   },
   description:
-    "806 Broker is a proprietary trading firm and general partnership operating systematic strategies on firm capital. Models stored on floppydisk.cc, backtested on general.exchange, executed via Interactive Brokers.",
+    "806 Brokers is a proprietary trading firm and general partnership operating systematic strategies on firm capital. Models stored on floppydisk.cc, backtested on general.exchange, executed via Interactive Brokers.",
   metadataBase: new URL("https://806broker.com"),
 };
 

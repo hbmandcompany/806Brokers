@@ -17,7 +17,7 @@ export function AccessForm() {
       <PageHeader
         label="Partnership Inquiry"
         title="Request Access"
-        description="806 Broker accepts a limited number of general partners each year. Complete the form below and our partnership committee will review your application."
+        description="806 Brokers accepts a limited number of general partners each year. Complete the form below and our partnership committee will review your application."
       />
 
       <section className="section-padding">
@@ -34,7 +34,7 @@ export function AccessForm() {
                       Application Received
                     </p>
                     <p className="mt-4 text-tan">
-                      Thank you for your interest in 806 Broker. A member of
+                      Thank you for your interest in 806 Brokers. A member of
                       our partnership committee will contact you within ten
                       business days if your profile aligns with our current
                       requirements.
