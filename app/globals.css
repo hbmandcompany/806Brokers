@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background-primary text-tan font-body text-base leading-relaxed antialiased;
+  }
+
+  ::selection {
+    @apply bg-terminal-muted text-off-white;
+  }
+}
+
+@layer components {
+  .container-grid {
+    @apply mx-auto w-full max-w-container px-container-x-mobile md:px-container-x;
+  }
+
+  .section-padding {
+    @apply py-section-y-mobile md:py-section-y;
+  }
+
+  .nav-link {
+    @apply relative font-mono text-nav uppercase text-tan transition-colors duration-200 hover:text-off-white;
+  }
+
+  .nav-link::after {
+    @apply absolute -bottom-1 left-0 h-px w-full origin-left scale-x-0 bg-terminal-green transition-transform duration-300 content-[''];
+  }
+
+  .nav-link:hover::after {
+    @apply scale-x-100;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full border border-terminal-green bg-terminal-green px-8 py-3 font-mono text-sm uppercase tracking-widest text-background-primary transition-all duration-200 hover:shadow-terminal-glow;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border border-border px-8 py-3 font-mono text-sm uppercase tracking-widest text-tan transition-all duration-200 hover:border-terminal-green hover:text-terminal-green;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-terminal-green bg-transparent px-6 py-2.5 font-mono text-sm uppercase tracking-widest text-terminal-green transition-all duration-200 hover:bg-terminal-green hover:text-background-primary hover:shadow-terminal-glow;
+  }
+
+  .display-heading {
+    @apply font-display text-off-white;
+  }
+
+  .mono-label {
+    @apply font-mono text-xs uppercase tracking-widest text-tobacco;
+  }
+
+  .gold-metric {
+    @apply font-mono text-metric text-gold;
+  }
+}
